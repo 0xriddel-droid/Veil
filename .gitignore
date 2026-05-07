@@ -1,0 +1,44 @@
+# ── Dependencies ──────────────────────────────────────────────────────────────
+node_modules/
+
+# ── Rust / Anchor build artifacts ─────────────────────────────────────────────
+target/
+
+# ── Next.js build output ───────────────────────────────────────────────────────
+.next/
+
+# ── Environment variables ─────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+.env.production
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── Solana / Anchor keypair files ─────────────────────────────────────────────
+# The wallet path in Anchor.toml points to ~/.config/solana/id.json (outside repo).
+# These patterns guard against accidentally copying a keypair into the project.
+id.json
+wallet.json
+keypair.json
+*.keypair.json
+keypairs/
+
+# ── IDE / editor ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Misc build / test artifacts ───────────────────────────────────────────────
+.anchor/
+test-ledger/
